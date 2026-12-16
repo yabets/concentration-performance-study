@@ -23,8 +23,7 @@ consumption on concentration performance differs depending on the study environm
 
 | Variable | Description |
 |----------|-------------|
-| environment | Study environment: 1 (quiet room), 2 (background music),
-3 (background conversations), 4 (nature sounds |
+| environment | Study environment: 1 (quiet room), 2 (background music), 3 (background conversations), 4 (nature sounds) |
 | caffeine | Caffeine group: 0 (no caffeine), 1 (caffeine |
 | sleep.hours | Average number of hours of sleep per night during the previous three nights |
 | concentration | Percentage of correctly answered questions on the concentration test (0–100%) |
