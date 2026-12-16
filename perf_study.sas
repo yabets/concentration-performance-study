@@ -51,9 +51,10 @@ proc reg data=datasets.concentration;
 run;
 
 proc glm data=datasets.concentration PLOTS =( DIAGNOSTICS RESIDUALS ( SMOOTH ));
-	class caffeine environment;
+	class caffeine(ref="1") environment;
 	model concentration = sleep_hours caffeine environment / solution;
 run;
+
 
 /* A new student who had an average sleep of 6.3 hours during the previous three nights,
 has to study in the nature sounds room, and has to drink a caffeinated drink. How
@@ -76,11 +77,6 @@ proc glm data=concentration2;
 	model concentration = sleep_hours caffeine environment / solution;
 	output out=newobspred(where=(concentration=.)) ucl=upper lcl=lower predicted=pred;
 run;
-	
-/* proc reg data=concentration2; */
-/* 	model concentration = sleep_hours caffeine environment; */
-/* 	output out=newobspred(where=(concentration=.)) ucl=upper lcl=lower prediced=pred; */
-/* run; */
 	
 proc print data=newobspred;
 run;
